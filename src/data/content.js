@@ -9,7 +9,7 @@ export const neofetchData = {
   `,
   stats: [
     { label: "OS", value: "ManzanoOS v1.1" },
-    { label: "Role", value: "Junior AI Engineer" },
+    { label: "Role", value: "AI Engineer" },
     {
       label: "Github",
       value: "github.com/manzzaano",
