@@ -12,7 +12,7 @@
         @contextmenu.prevent
       />
       <h1 class="text-2xl font-bold text-white leading-tight">Ismael Manzano</h1>
-      <p class="font-mono text-sm mt-1" style="color: rgba(74,222,128,0.9)">▸ Junior AI Engineer</p>
+      <p class="font-mono text-sm mt-1" style="color: rgba(74,222,128,0.9)">▸ AI Engineer</p>
       <p class="font-mono text-xs text-white/35 mt-0.5">{{ currentLang === 'es' ? 'España' : 'Spain' }}</p>
     </div>
 
